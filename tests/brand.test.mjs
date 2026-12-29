@@ -137,12 +137,11 @@ test('no artwork: no plume, no wisp, no forest; the ember only as the assistant'
 });
 
 test('the fonts are the family’s four, swapped in when they load', () => {
-  const href = html.match(/<link\s+href="(https:\/\/fonts\.googleapis\.com\/css2[^"]+)"/)?.[1] ?? '';
-  const families = [...href.matchAll(/family=([^&]+)/g)].map(([, family]) => family);
-  // Grenze Gotisch at 800 only: it sets the name and nothing else.
-  assert.deepEqual(families, ['Grenze+Gotisch:wght@800', 'JetBrains+Mono:wght@400', 'Spectral:ital,wght@0,400;0,600;1,400', 'Zen+Antique']);
-  assert.match(href, /[?&]display=swap\b/);
-  assert.match(html, /<link rel="preconnect" href="https:\/\/fonts\.gstatic\.com" crossorigin/);
+  // The sheet (gand-web-assets) has Grenze Gotisch at 800 only (it sets the name and nothing else),
+  // JetBrains Mono 400, Spectral 400/600/400i and Zen Antique 400. A published sheet never changes.
+  assert.match(html, /<link\s+href="https:\/\/assets\.gand\.tr\/css\/v1\/resume-arda-tr\.css"/);
+  assert.match(html, /<link rel="preconnect" href="https:\/\/assets\.gand\.tr" crossorigin/);
+  assert.doesNotMatch(html, /fonts\.(?:googleapis|gstatic)\.com/);
   assert.doesNotMatch(html, /Archivo|IBM\+?\s?Plex|Noto\+?\s?Sans|Big\+?\s?Shoulders/);
 });
 

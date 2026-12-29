@@ -24,7 +24,7 @@ Multi-language resume/portfolio site for Arda Karaduman. The site is built with 
 - Vite 8 (client build + SSR prerender)
 - Astryx 0.7.17 (`@astryxdesign/core`, pinned) components for controls, with the family's built `arda` theme; the page's own rules are plain CSS in `client/src/index.css`
 - PDFKit (PDF resumes) and `docx` (DOCX resumes)
-- Grenze Gotisch (the name only) + Spectral + JetBrains Mono + Zen Antique for Japanese (Google Fonts)
+- Grenze Gotisch (the name only) + Spectral + JetBrains Mono + Zen Antique for Japanese (from `assets.gand.tr`)
 - A Cloudflare Worker (static assets) for hosting, deployed by hand; GitHub Actions for the build check
 
 ## Repository Layout

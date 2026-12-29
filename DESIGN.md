@@ -81,7 +81,7 @@ same page as everyone else and the same page that prints.
 
 ## Typography
 
-Google Fonts, `display=swap`, preconnected: Grenze Gotisch 800 · Spectral 400,
+From our own host (`assets.gand.tr`, sheet `resume-arda-tr`), `display=swap`, preconnected: Grenze Gotisch 800 · Spectral 400,
 400 italic, 600 · JetBrains Mono 400 · Zen Antique 400.
 
 | What | Face | Size |

@@ -207,7 +207,7 @@ async function build() {
         }
         // public/fonts/ holds the Noto TTFs that scripts/generate-resume.mjs
         // embeds into the PDFs. They are *build inputs*, not site assets — the
-        // page loads its fonts from Google Fonts and has never
+        // page loads its fonts from assets.gand.tr and has never
         // referenced /fonts/. Copying them shipped 86 MB to GitHub Pages for
         // nothing.
         if (src === fontsPath || src.startsWith(fontsPath + path.sep)) {
